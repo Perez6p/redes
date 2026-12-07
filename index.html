@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Pérez Padial · Redes sociales</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#17161a;--soft:#5d5a63;--line:#e7e2d9;--acc:#e4432d;--acc2:#0f766e;--dark:#17161a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:58px;gap:12px}
+nav b{white-space:nowrap}
+nav a{color:var(--soft);text-decoration:none;font-size:15px;margin-left:18px}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.08;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,36px);letter-spacing:-.01em;line-height:1.2;margin-bottom:10px}
+h3{font-size:19px;margin-bottom:6px;line-height:1.3}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.lead{color:var(--soft);font-size:19px;max-width:62ch}
+.kicker{color:var(--acc);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:12px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:13px 24px;border-radius:99px;font-weight:600;margin:26px 10px 0 0}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.phone{background:var(--dark);color:#fff;border-radius:34px;padding:20px 16px;box-shadow:0 24px 50px rgba(23,22,26,.2)}
+.search{background:#2c2a31;border-radius:99px;padding:10px 16px;font-size:14px;margin-bottom:14px}
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vid{aspect-ratio:9/14;border-radius:14px;padding:10px;display:flex;align-items:flex-end;font-size:12.5px;line-height:1.35;font-weight:600}
+.v1{background:linear-gradient(160deg,#f08a5d,#b83b5e);outline:3px solid #ffd166}
+.v2{background:linear-gradient(160deg,#3f72af,#112d4e)}
+.v3{background:linear-gradient(160deg,#52b788,#1b4332)}
+.v4{background:linear-gradient(160deg,#9d8189,#4a3f55)}
+.note{font-size:12.5px;color:var(--soft);text-align:center;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card p,.card li{color:var(--soft);font-size:15.5px}
+.card ul{padding-left:18px;margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.tags span{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 15px;font-size:14.5px}
+.steps{counter-reset:s}
+.steps .card::before{counter-increment:s;content:counter(s);display:block;color:var(--acc);font-weight:800;font-size:30px;margin-bottom:6px}
+.tablewrap{overflow-x:auto;margin-top:28px}
+table{width:100%;min-width:560px;border-collapse:collapse;background:var(--card);border:1px solid var(--line)}
+th,td{text-align:left;padding:13px 16px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.price{font-size:34px;font-weight:800;margin:8px 0}
+.price small{font-size:15px;font-weight:500;color:var(--soft)}
+.card.best{border:2px solid var(--acc)}
+.badge{display:inline-block;background:var(--acc);color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;margin-bottom:8px}
+.web{border-left:4px solid var(--acc2);margin-top:22px}
+#contacto{text-align:center;border:0}
+#contacto .lead{margin:0 auto}
+footer{padding:24px 0 40px;text-align:center;color:var(--soft);font-size:13.5px}
+@media(max-width:780px){.hero{grid-template-columns:1fr}.phone{max-width:340px;margin:0 auto}nav .links{display:none}section{padding:52px 0}}
+@media print{nav,.btn.alt{display:none}body{background:#fff;font-size:13px}section{padding:24px 0}.card,.phone,tr{break-inside:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Carlos Pérez Padial</b>
+  <div class="links"><a href="#perfil">Perfil</a><a href="#servicios">Servicios</a><a href="#metodo">Método</a><a href="#planes">Planes</a><a href="#contacto">Contacto</a></div>
+</div></nav>
+
+<section><div class="wrap hero">
+  <div>
+    <p class="kicker">Community manager · TikTok · Instagram</p>
+    <h1>Que te encuentren cuando están buscando lo que ofreces</h1>
+    <p class="lead" style="margin-top:18px">Cada vez más gente usa TikTok e Instagram como buscador: dónde cenar, dónde dormir, qué visitar. Yo me encargo de que tu negocio tenga algo que enseñar cuando eso ocurre.</p>
+    <a class="btn" href="#contacto">Pedir diagnóstico gratuito</a><a class="btn alt" href="#planes">Ver planes</a>
+  </div>
+  <div>
+    <div class="phone">
+      <div class="search">🔍 dónde comer un buen italiano en Valencia</div>
+      <div class="vids">
+        <div class="vid v1">Tu negocio: la pasta fresca, hecha delante de ti</div>
+        <div class="vid v2">3 sitios para cenar cerca del centro</div>
+        <div class="vid v3">Probamos el tiramisú de la casa</div>
+        <div class="vid v4">Terraza tranquila para una cita</div>
+      </div>
+    </div>
+    <p class="note">Ilustración del objetivo, no son resultados reales.</p>
+  </div>
+</div></section>
+
+<section id="perfil"><div class="wrap">
+  <p class="kicker">Perfil</p>
+  <h2>Un ingeniero llevando tus redes</h2>
+  <p class="lead">Soy Carlos Pérez Padial, ingeniero en Electrónica Industrial y Automática especializado en visión artificial. Trabajo con imagen, datos y automatización, y aplico esa forma de pensar al contenido: se prueba, se mide y se repite lo que funciona.</p>
+  <div class="grid">
+    <div class="card"><h3>Ojo para la imagen</h3><p>La visión artificial va de luz, encuadre y detalle. Lo mismo que hace que un plato o una habitación entren por los ojos.</p></div>
+    <div class="card"><h3>Decisiones con datos</h3><p>Retención, guardados, búsquedas y visitas al perfil mandan más que las corazonadas.</p></div>
+    <div class="card"><h3>Procesos automatizados</h3><p>Calendario, plantillas y herramientas de programación para publicar con constancia sin quitarte tiempo.</p></div>
+  </div>
+  <div class="tags"><span>Estrategia de contenido</span><span>Vídeo vertical</span><span>Edición y subtítulos</span><span>SEO en TikTok e Instagram</span><span>Ficha de Google</span><span>Programación de publicaciones</span><span>Analítica</span><span>Diseño web</span></div>
+</div></section>
+
+<section id="servicios"><div class="wrap">
+  <p class="kicker">Servicios</p>
+  <h2>Me ocupo de todo, tú de tu negocio</h2>
+  <div class="grid">
+    <div class="card"><h3>Vídeos para TikTok y Reels</h3><p>Ideas, guion, grabación, montaje, subtítulos y publicación todos los días.</p></div>
+    <div class="card"><h3>Posicionamiento en búsquedas</h3><p>Títulos, textos, voz y ubicación pensados para lo que la gente escribe: «brunch en…», «hotel con encanto en…».</p></div>
+    <div class="card"><h3>Comunidad</h3><p>Respuesta a comentarios y mensajes con el tono de tu marca.</p></div>
+    <div class="card"><h3>Reputación</h3><p>Forma sencilla de pedir reseñas a clientes reales (por ejemplo, con un QR) y respuesta cuidada a todas, buenas y malas.</p></div>
+    <div class="card"><h3>Ficha de Google</h3><p>Fotos, horarios, carta o servicios y novedades siempre al día.</p></div>
+    <div class="card"><h3>Informe mensual</h3><p>En lenguaje claro: qué se publicó, qué funcionó y qué cambiamos.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <p class="kicker">Sectores</p>
+  <h2>Si alguien puede buscarlo, se puede enseñar</h2>
+  <div class="tablewrap"><table>
+    <tr><th>Negocio</th><th>Lo que busca la gente</th><th>Ejemplo de vídeo</th></tr>
+    <tr><td>Restaurantes y bares</td><td>«dónde comer en…»</td><td>El plato estrella, de la cocina a la mesa</td></tr>
+    <tr><td>Hoteles y alojamientos</td><td>«dónde dormir en…»</td><td>Recorrido por la habitación y las vistas al despertar</td></tr>
+    <tr><td>Peluquería y estética</td><td>«balayage en…»</td><td>Antes y después, con permiso del cliente</td></tr>
+    <tr><td>Gimnasios y academias</td><td>«clases de… cerca»</td><td>Cómo es la primera clase</td></tr>
+    <tr><td>Tiendas locales</td><td>«regalos originales en…»</td><td>Tres ideas de regalo según presupuesto</td></tr>
+    <tr><td>Ocio y turismo</td><td>«qué hacer en…»</td><td>La experiencia en 20 segundos</td></tr>
+    <tr><td>Talleres e inmobiliarias</td><td>«cuánto cuesta…»</td><td>Respuesta a la duda más repetida</td></tr>
+  </table></div>
+</div></section>
+
+<section id="metodo"><div class="wrap">
+  <p class="kicker">Método</p>
+  <h2>Cómo trabajamos</h2>
+  <div class="grid steps">
+    <div class="card"><h3>Diagnóstico</h3><p>Reviso tus redes, tu ficha y lo que aparece al buscar tu tipo de negocio en tu zona.</p></div>
+    <div class="card"><h3>Plan del mes</h3><p>Calendario de temas que apruebas antes de grabar.</p></div>
+    <div class="card"><h3>Grabación y publicación</h3><p>Sesiones concentradas en tu local para tener material de varias semanas.</p></div>
+    <div class="card"><h3>Medir y ajustar</h3><p>Cada mes se mantiene lo que atrae clientes y se descarta lo que no.</p></div>
+  </div>
+</div></section>
+
+<section id="planes"><div class="wrap">
+  <p class="kicker">Planes por suscripción</p>
+  <h2>Cuota mensual, sin sorpresas</h2>
+  <p class="lead">Precios orientativos, IVA no incluido.</p>
+  <div class="grid">
+    <div class="card best"><span class="badge">El esencial</span><h3>Diario</h3><div class="price">400 € <small>/mes</small></div><ul><li>Publicación todos los días en TikTok</li><li>Publicación todos los días en Instagram</li><li>1 sesión de grabación al mes en tu local</li><li>Guion, montaje, subtítulos y textos para búsquedas</li><li>Informe mensual</li></ul></div>
+    <div class="card"><h3>Diario + Comunidad</h3><div class="price">600 € <small>/mes</small></div><ul><li>Todo lo del plan Diario</li><li>2 sesiones de grabación al mes</li><li>Respuesta a comentarios y mensajes en días laborables</li><li>Gestión de reseñas y ficha de Google</li><li>Reunión mensual</li></ul></div>
+    <div class="card"><h3>Diario + Web</h3><div class="price">800 € <small>/mes</small></div><ul><li>Todo lo de Diario + Comunidad</li><li>Página web a medida incluida en la cuota</li><li>Cambios de temporada y mantenimiento</li></ul></div>
+  </div>
+  <div class="card web"><h3>Extra opcional: web + chapas NFC</h3>
+    <p>Tu cliente acerca el móvil a una chapa en la mesa o en recepción, sin instalar nada, y entra en una web a medida con tu marca y el acceso directo para dejar su opinión en Google.</p>
+    <ul><li>Varios estilos de web, adaptada al móvil</li><li>Ambientación por temporadas: Navidad, verano, Halloween, tu aniversario</li><li>Informe mensual de escaneos y evolución de reseñas</li></ul>
+    <p style="margin-top:10px"><b>Servicio desde 25 €/mes, sin permanencia.</b> Incluido en el plan Diario + Web y disponible como extra en los demás.</p>
+    <div class="tablewrap" style="margin-top:14px"><table>
+      <tr><th>Chapas</th><td>1</td><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td></tr>
+      <tr><th>Precio</th><td>20 €</td><td>85 €</td><td>145 €</td><td>180 €</td><td>205 €</td><td>230 €</td><td>255 €</td></tr>
+    </table></div>
+    <p style="margin-top:8px">Las chapas se pagan aparte. Más de 30: precio especial. IVA no incluido.</p>
+  </div>
+</div></section>
+
+<section id="contacto"><div class="wrap">
+  <p class="kicker">Contacto</p>
+  <h2>Empecemos por mirar cómo te ven hoy</h2>
+  <p class="lead">Te preparo un diagnóstico gratuito: qué aparece cuando buscan un negocio como el tuyo y tres ideas de vídeo para empezar. Sin compromiso.</p>
+  <a class="btn" href="mailto:perez6p@gmail.com?subject=Diagn%C3%B3stico%20de%20redes">perez6p@gmail.com</a>
+</div></section>
+
+<footer>Carlos Pérez Padial · Gestión de redes sociales y web</footer>
+</body>
+</html>
